@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react'
-import FluidIntroPlayer from './FluidIntroPlayer'
 
 export default function ProjectMedia({
   project,
@@ -7,15 +6,6 @@ export default function ProjectMedia({
   useDetailMedia = false,
 }) {
   const [imgError, setImgError] = useState(false)
-
-  if (!useDetailMedia && project.fluidIntro) {
-    return (
-      <FluidIntroPlayer
-        label="60 FPS SIMULATION DEMO"
-        aspect={aspect}
-      />
-    )
-  }
 
   const activeSrc =
     useDetailMedia && project.detailMedia ? project.detailMedia : project.media
@@ -61,7 +51,7 @@ export default function ProjectMedia({
           alt={`${project.title} preview`}
           onError={() => setImgError(true)}
           className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.02] ${
-            shouldContain ? 'object-contain p-6' : 'object-cover object-top'
+            shouldContain ? 'object-contain p-2' : 'object-cover object-top'
           }`}
           loading="lazy"
         />

@@ -1,14 +1,13 @@
 export const PROJECTS = [
-  {
+{
     slug: 'fluid-simulator',
     title: 'Fluid Simulator',
     featured: true,
-    fluidIntro: true,
     shortIntro:
       'Real-time 2D particle fluid simulation built from scratch in C++ using Smooth Particle Hydrodynamics.',
     stack: ['C++17', 'SDL3', 'OpenGL', 'ImGui'],
     github: 'https://github.com/AkshatSingh-90056/Fluid-Simulator',
-    media: '/media/fluid-wave.png',
+    media: '/media/fluid-intro.mp4',
     detailMedia: null,
     gallery: [
       {
